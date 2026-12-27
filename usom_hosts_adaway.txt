@@ -2461,6 +2461,7 @@
 0.0.0.0 101-mayisozelfirsat.online
 0.0.0.0 101-mayisson.com
 0.0.0.0 101-mayissongun.com
+0.0.0.0 101-mobil-alisveris-online-extra-siparis-indirim-tr.vzz03331.site
 0.0.0.0 101-mobil-alisveris-online-tr.kasim-ozel.online
 0.0.0.0 101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
 0.0.0.0 101-mobil-alisvers-online-ozel-tr.sponsorda.online
@@ -2674,6 +2675,7 @@
 0.0.0.0 10101010111.cloud
 0.0.0.0 10101010111.viewdns.net
 0.0.0.0 1010101011101011011.webredirect.org
+0.0.0.0 101010111010101101.webredirect.org
 0.0.0.0 101010119111333.cloud
 0.0.0.0 101010190101011019tr.cloud
 0.0.0.0 10101019991.cloud
@@ -2681,6 +2683,7 @@
 0.0.0.0 1010102200.cloud
 0.0.0.0 101010233123.duckdns.org
 0.0.0.0 101010922-12-2.cloud
+0.0.0.0 101011110101.myddns.me
 0.0.0.0 101011aktuelim.com
 0.0.0.0 1010140ileheemen.webredirect.org
 0.0.0.0 1010192922123.cloud
@@ -9834,6 +9837,7 @@
 0.0.0.0 21812821727327272.duckdns.org
 0.0.0.0 21819121.uk
 0.0.0.0 218450460235u89x3z3457.icu
+0.0.0.0 2184924.sbs
 0.0.0.0 218566.com
 0.0.0.0 21858233.cloud
 0.0.0.0 218772142121.duckdns.org
@@ -14802,6 +14806,7 @@
 0.0.0.0 42213212254122455122455224596.xyz
 0.0.0.0 42213212254122455122455224597.xyz
 0.0.0.0 42213212254122455122455224598.xyz
+0.0.0.0 42213212254122455122455224599.xyz
 0.0.0.0 4226541e-3.b-cdn.net
 0.0.0.0 4231213213123.cloud
 0.0.0.0 423123543412312534234.online
@@ -16699,6 +16704,7 @@
 0.0.0.0 5218071141688265.net
 0.0.0.0 5219082519.xyz
 0.0.0.0 521lk215kl215.xyz
+0.0.0.0 52213212254122455122455224590.xyz
 0.0.0.0 522199924210kuzas.shop
 0.0.0.0 52235236fsd523.click
 0.0.0.0 522g86.info
@@ -18235,6 +18241,7 @@
 0.0.0.0 6112345-867566082.online
 0.0.0.0 611348134839.online
 0.0.0.0 61161672x.duckdns.org
+0.0.0.0 611a.duckdns.org
 0.0.0.0 612255225.cloud
 0.0.0.0 612282.xyz
 0.0.0.0 61231231235512.cloud
@@ -18721,6 +18728,7 @@
 0.0.0.0 660danm.top
 0.0.0.0 6612012775751.cloud
 0.0.0.0 66126121.xyz
+0.0.0.0 6612697616152.net
 0.0.0.0 66166266457721.cloud
 0.0.0.0 66201.cloud
 0.0.0.0 66205552.cloud
@@ -22118,6 +22126,7 @@
 0.0.0.0 88xgd932p.duckdns.org
 0.0.0.0 88zpv47nuh09wq7.ml
 0.0.0.0 88zr7cua.atwebpages.com
+0.0.0.0 89053253.sbs
 0.0.0.0 89113133.cloud
 0.0.0.0 891244.xyz
 0.0.0.0 89151111.com
@@ -35049,6 +35058,7 @@
 0.0.0.0 ads.wcond.site
 0.0.0.0 ads33188.site
 0.0.0.0 adsaara.sbs
+0.0.0.0 adsadasdasd.xyz
 0.0.0.0 adsadburadanhemenalve.digital
 0.0.0.0 adsadburadanhemenalvesa.digital
 0.0.0.0 adsaddasddasdasds.sbs
@@ -35582,6 +35592,7 @@
 0.0.0.0 afadedevlet.xn--fiqz9s
 0.0.0.0 afadestek.net
 0.0.0.0 afadftk.tk
+0.0.0.0 afadgonullu.elearningsolutions.net
 0.0.0.0 afadhemenyardim.com
 0.0.0.0 afadkizilay.vg
 0.0.0.0 afadkizilay.ws
@@ -36938,6 +36949,8 @@
 0.0.0.0 ahlatcimenkuldegerler.com
 0.0.0.0 ahlatcimenkuldegerler.xyz
 0.0.0.0 ahlatcimenkulkiymetler.com
+0.0.0.0 ahlatcimenkulonline.com
+0.0.0.0 ahlatcimenkultr.com
 0.0.0.0 ahlatcionline.com
 0.0.0.0 ahlatcistore.net
 0.0.0.0 ahlatciwebyatirim.com
@@ -42103,6 +42116,7 @@
 0.0.0.0 aksandaal.online
 0.0.0.0 aksandaal.xyz
 0.0.0.0 aksanko.click
+0.0.0.0 aksarackiralama.com
 0.0.0.0 aksaraysube.com.tr
 0.0.0.0 aksaraysube.online
 0.0.0.0 aksaraysube.xyz
@@ -45137,6 +45151,7 @@
 0.0.0.0 alemdeyek1.xyz
 0.0.0.0 alemdeyok1.xyz
 0.0.0.0 alemencik1.ddns.net
+0.0.0.0 alemivo.online
 0.0.0.0 alemmcukur.com
 0.0.0.0 alemreson.com
 0.0.0.0 alemvnelff.duckdns.org
@@ -46129,6 +46144,7 @@
 0.0.0.0 aliviateconmigo.com.co
 0.0.0.0 alivockrepi.click
 0.0.0.0 aliwork.zapto.org
+0.0.0.0 aliyecicek.com
 0.0.0.0 aliyenicenidengons.site
 0.0.0.0 aliyorsanindirimdenal.com.tr
 0.0.0.0 aliyorsanindirimdenal.xyz
@@ -48350,6 +48366,7 @@
 0.0.0.0 anadolukultur.net
 0.0.0.0 anadolulinked.com
 0.0.0.0 anadolumahkeme.org
+0.0.0.0 anadolumcicek.com
 0.0.0.0 anadolumcicek.netlify.app
 0.0.0.0 anadolumd-portfoy.com
 0.0.0.0 anadolumd.com
@@ -52790,6 +52807,7 @@
 0.0.0.0 aracmuayenesistemi.xyz
 0.0.0.0 aracmuayenesonuc.com
 0.0.0.0 aracmuayenesorgu.com
+0.0.0.0 aracmuayenesorgulagovtr.xyz
 0.0.0.0 aracmuayenesorgulama.net
 0.0.0.0 aracmuayenesorgulamalar.com
 0.0.0.0 aracmuayenetabiki.blogspot.com
@@ -55202,6 +55220,7 @@
 0.0.0.0 asddfs333.nicepage.io
 0.0.0.0 asddfsdfs.ddns.net
 0.0.0.0 asddsa.site
+0.0.0.0 asddsadsadsadsatwea.store
 0.0.0.0 asddsdesdsdfsfdfebimcell444.net
 0.0.0.0 asddsdsdsasddbbmmmcelll.one
 0.0.0.0 asddsfzcxqwedfdsf.ddns.net
@@ -58736,6 +58755,7 @@
 0.0.0.0 avisaraclar724.online
 0.0.0.0 avisaraclari724.online
 0.0.0.0 avisaraclistesi.site
+0.0.0.0 avisaracmerkezi.com
 0.0.0.0 avisauto.com.tr
 0.0.0.0 avisbayramfirsatlar.com
 0.0.0.0 avisbayramfirsatlari.com
@@ -58767,6 +58787,7 @@
 0.0.0.0 avisfilokiralama.com.tr
 0.0.0.0 avisfilokurumsal.com
 0.0.0.0 avisfilom.tk
+0.0.0.0 avisfilomerkez.com
 0.0.0.0 avisfilomerkezi.com
 0.0.0.0 avisfilorent.com
 0.0.0.0 avisfilorental.com
@@ -58960,7 +58981,9 @@
 0.0.0.0 avisotokoc.com
 0.0.0.0 avisotokoc.net
 0.0.0.0 avisotokocfilo.com
+0.0.0.0 avisotokockiralama.top
 0.0.0.0 avisotokoconline.com
+0.0.0.0 avisotokocresmi.com
 0.0.0.0 avisotokocrezervasyon.com
 0.0.0.0 avisotokocturkey.com
 0.0.0.0 avisotolistesi.site
@@ -59164,6 +59187,7 @@
 0.0.0.0 avnfilo.net
 0.0.0.0 avnjjahfyd.duckdns.org
 0.0.0.0 avnlasrch.com
+0.0.0.0 avnrentacar.com
 0.0.0.0 avnrentcar.com
 0.0.0.0 avntjbsvur1s.com
 0.0.0.0 avntsbsa.com
@@ -59338,6 +59362,7 @@
 0.0.0.0 avsglobalkiralama.xyz
 0.0.0.0 avsgoarac.com
 0.0.0.0 avsgocar.com
+0.0.0.0 avsgocar.online
 0.0.0.0 avsgroupcar.com
 0.0.0.0 avsgroupcar.online
 0.0.0.0 avsgroupcargo.online
@@ -59358,6 +59383,7 @@
 0.0.0.0 avsgrouprentgo.online
 0.0.0.0 avsguncel.com
 0.0.0.0 avsguncelkirala.com
+0.0.0.0 avshemen.com
 0.0.0.0 avshemenfilo.com
 0.0.0.0 avshemenkiralama.com
 0.0.0.0 avshepyaninda.com
@@ -59426,6 +59452,7 @@
 0.0.0.0 avsotomobilmerkezi.com
 0.0.0.0 avsotomobiltr.com
 0.0.0.0 avsotomotivkirala.com
+0.0.0.0 avsotomotivtr.com
 0.0.0.0 avsotomotivturkiye.com
 0.0.0.0 avsotorentacar.com
 0.0.0.0 avsotorentacar.online
@@ -63357,6 +63384,7 @@
 0.0.0.0 bananasquad.ru
 0.0.0.0 bananeelaaa.app
 0.0.0.0 bananesananesdadsa.site
+0.0.0.0 bananlapq-nqhsqlakw.icu
 0.0.0.0 banaonaylazimm.ga
 0.0.0.0 banaozel--sahibinden.com
 0.0.0.0 banaozel-alisveris.com
@@ -70322,6 +70350,7 @@
 0.0.0.0 bdv-bsvcmpgn.shop
 0.0.0.0 bdv-cmpgn.shop
 0.0.0.0 bdv-garanti-mobil-giris.com
+0.0.0.0 bdv-trvls.icu
 0.0.0.0 bdva-kampanyalar.net
 0.0.0.0 bdva.com.ru
 0.0.0.0 bdvimcceelll.com
@@ -73162,6 +73191,7 @@
 0.0.0.0 biguymak.html-5.me
 0.0.0.0 bigwlat.ddns.net
 0.0.0.0 bigww.ddns.net
+0.0.0.0 bihaberci.com
 0.0.0.0 biharimharimlo.uno
 0.0.0.0 bihcjrcsbhkx.me.uk
 0.0.0.0 bihdell.com
@@ -101923,6 +101953,7 @@
 0.0.0.0 cds-tickets.ru
 0.0.0.0 cds203.ddns.net
 0.0.0.0 cdsbml.top
+0.0.0.0 cdscsbebd.giize.com
 0.0.0.0 cdscscsdcsf.top
 0.0.0.0 cdsflclkaskdcaskcdas.bond
 0.0.0.0 cdsflclkaskdcaskcdas.cfd
@@ -121902,6 +121933,7 @@
 0.0.0.0 deductiveelastic.top
 0.0.0.0 deductshrubbery.top
 0.0.0.0 deduebofdupeops.ddns.net
+0.0.0.0 dedvanfd.blogspot.com
 0.0.0.0 dee-acik-dennizim.fun
 0.0.0.0 dee-dee-acikaciik.tech
 0.0.0.0 deedarchive.top
@@ -131728,6 +131760,7 @@
 0.0.0.0 diijiital-vakifbank-platform-com-tr.ml
 0.0.0.0 diijiital-vakifbank-platform-com-tr.tk
 0.0.0.0 diijiitalbbvva5235123.top
+0.0.0.0 diijiitallbbvvaa352.sbs
 0.0.0.0 diijitaldenizkampanyasiv2.tk
 0.0.0.0 diiqngijkpop.com
 0.0.0.0 diiqngijkpop.in
@@ -131781,6 +131814,8 @@
 0.0.0.0 dijiitalbbvaa85432.top
 0.0.0.0 dijiitalbbvvaa23514.top
 0.0.0.0 dijiitaldeniz-onlinekampanyav2.tk
+0.0.0.0 dijiitalkanal19115.sbs
+0.0.0.0 dijiitalkanal19235.sbs
 0.0.0.0 dijiitalkanal202627.sbs
 0.0.0.0 dijiitalkanal22342344234.sbs
 0.0.0.0 dijiitalkanal22523124234.sbs
@@ -135729,6 +135764,7 @@
 0.0.0.0 doguburs.org
 0.0.0.0 doguranium.top
 0.0.0.0 dogurjfroy.duckdns.org
+0.0.0.0 dogus2filo.com
 0.0.0.0 dogusholdingburs.com
 0.0.0.0 dogusholdingvakfi.com
 0.0.0.0 dogusigortabroker.net.tr
@@ -137854,6 +137890,7 @@
 0.0.0.0 drive.publicvm.com
 0.0.0.0 drive.staticcontent.kz
 0.0.0.0 drive.us-dos.securitel.com
+0.0.0.0 drivecarsfilo.com
 0.0.0.0 drivedefend.com
 0.0.0.0 drivegmail.top
 0.0.0.0 drivegoogel.cam
@@ -158809,9 +158846,11 @@
 0.0.0.0 enuygunarabakirala.com.tr
 0.0.0.0 enuygunarabakiralama.com
 0.0.0.0 enuygunarabakiralama.com.tr
+0.0.0.0 enuygunarabakiralama.xyz
 0.0.0.0 enuygunaracinikirala.com
 0.0.0.0 enuygunarackirala.com.tr
 0.0.0.0 enuygunarackirala.rest
+0.0.0.0 enuygunarackirala.xyz
 0.0.0.0 enuygunarackiralama.rest
 0.0.0.0 enuygunarackiralamalar.com
 0.0.0.0 enuygunburadanalinir.net
@@ -162863,6 +162902,7 @@
 0.0.0.0 evasivetemporal.top
 0.0.0.0 evastaflip.top
 0.0.0.0 evastatasd.giize.com
+0.0.0.0 evasyuton.gleeze.com
 0.0.0.0 evatandas-aidatiadelerindesongun.com
 0.0.0.0 evatandas-aidatiadelerindesongun.net
 0.0.0.0 evatandas-aidatiadelerindesongunler.net
@@ -170705,6 +170745,7 @@
 0.0.0.0 figvan.com
 0.0.0.0 fihcaur.duckdns.org
 0.0.0.0 fihgdjhfdhffdf.net
+0.0.0.0 fihuvuv.shop
 0.0.0.0 fiiauediehduefuge.com
 0.0.0.0 fiiauediehduefuge.in
 0.0.0.0 fiiauediehduefuge.ru
@@ -170812,6 +170853,7 @@
 0.0.0.0 file-share-every-fun.com
 0.0.0.0 file-share.officeweb.live
 0.0.0.0 file-share.works
+0.0.0.0 file-toptangida.my-homeip.de
 0.0.0.0 file-yeni.duckdns.org
 0.0.0.0 file-zilla-projectt.org
 0.0.0.0 file.archat.us
@@ -170891,6 +170933,7 @@
 0.0.0.0 filemarblegarden.sbs
 0.0.0.0 filemarket.sbs
 0.0.0.0 filemarket.teb.com.se
+0.0.0.0 filemarketalisverisrehberi.cfd
 0.0.0.0 filemarketalisverisrehberimarket.cfd
 0.0.0.0 filemarketalisverisrehberimarket.sbs
 0.0.0.0 filemarketi.com.tr
@@ -171080,6 +171123,7 @@
 0.0.0.0 filokapida.com.tr
 0.0.0.0 filokapida.live
 0.0.0.0 filokirala.shop
+0.0.0.0 filokirala360.com
 0.0.0.0 filokiralamahizmetim.com
 0.0.0.0 filokiralamahizmetleri.com
 0.0.0.0 filokiram.com.tr
@@ -174328,6 +174372,8 @@
 0.0.0.0 firsatubo.xyz
 0.0.0.0 firsatuelduyuru.net
 0.0.0.0 firsaturunhaftasi.com.tr
+0.0.0.0 firsaturunler.click
+0.0.0.0 firsaturunler.xyz
 0.0.0.0 firsaturunleral.com
 0.0.0.0 firsaturunleral.net.tr
 0.0.0.0 firsaturunlerdepo.com.tr
@@ -176732,6 +176778,7 @@
 0.0.0.0 formkapisi.com
 0.0.0.0 formlar-devlethibeleri.com
 0.0.0.0 formlar-edevletiadebasvuru.com
+0.0.0.0 formlarevlerkonutlar.info
 0.0.0.0 formlartokibasvuru.info
 0.0.0.0 formlartokievleri.org
 0.0.0.0 formm.xyz
@@ -178157,6 +178204,7 @@
 0.0.0.0 frsgeldibralarda.com
 0.0.0.0 frsitsdemasbrdayzs.tech
 0.0.0.0 frskqy.duckdns.org
+0.0.0.0 frslatkmnpyabsvr1546.online
 0.0.0.0 frsllrmskmczskkkckczc.click
 0.0.0.0 frslr0shop.shop
 0.0.0.0 frsltarkmpya3129.online
@@ -181408,6 +181456,7 @@
 0.0.0.0 garantibaharsurprizleri.gq
 0.0.0.0 garantibaharsurprizleri.ml
 0.0.0.0 garantibaharsurprizleri.tk
+0.0.0.0 garantibahis274.com
 0.0.0.0 garantibakimdayilbasi.com
 0.0.0.0 garantibambaska.top
 0.0.0.0 garantibanaozelkrdbbv.vercel.app
@@ -193298,6 +193347,7 @@
 0.0.0.0 gptforads.info
 0.0.0.0 gptforbusiness.site
 0.0.0.0 gptgrok.ai
+0.0.0.0 gptih.eu.cc
 0.0.0.0 gptrbtt4.duckdns.org
 0.0.0.0 gpttgov.top
 0.0.0.0 gpttweb.com
@@ -194892,6 +194942,8 @@
 0.0.0.0 gropinggo.com
 0.0.0.0 grosir.top
 0.0.0.0 grosjeangerard.hopto.org
+0.0.0.0 gross-anpa-marketler.dns.army
+0.0.0.0 grossanpmarket.dns.army
 0.0.0.0 grossklos.de
 0.0.0.0 grossularious.com
 0.0.0.0 grostromanly.com
@@ -195905,6 +195957,7 @@
 0.0.0.0 gulperfish.com
 0.0.0.0 gulphyvv.com
 0.0.0.0 gulrndvusl.net
+0.0.0.0 gulsahcicek.com
 0.0.0.0 gulsenevi.org
 0.0.0.0 gulsenkartal.com
 0.0.0.0 gulshanti.com
@@ -201152,6 +201205,7 @@
 0.0.0.0 haciabidiyarda.net
 0.0.0.0 hacibekir.buzz
 0.0.0.0 haciendadeclarevot.com
+0.0.0.0 hacikadinnerde.com
 0.0.0.0 hacikdenizv2denizbank.co.vu
 0.0.0.0 haciko-sokakhayvanlarinadestek.cf
 0.0.0.0 hacinur.online
@@ -204406,6 +204460,7 @@
 0.0.0.0 halkcepte.tk
 0.0.0.0 halkcepten2019firsatim.ml
 0.0.0.0 halkceptesube.tk
+0.0.0.0 halkcicek.com
 0.0.0.0 halkcimpatlamapls.ice.fo
 0.0.0.0 halkda--martsurprizleri.ml
 0.0.0.0 halkda--martsurprizleri.tk
@@ -207404,8 +207459,10 @@
 0.0.0.0 havalimanarackiralamahizmetlerii.com
 0.0.0.0 havalimaniaarackiralasana.com
 0.0.0.0 havalimaniarabakiralama.com.tr
+0.0.0.0 havalimaniarabakiralama.xyz
 0.0.0.0 havalimaniarabakiralamabirimi.com
 0.0.0.0 havalimaniarackiralama.co
+0.0.0.0 havalimaniarackiralama.xyz
 0.0.0.0 havalimanibudget.com
 0.0.0.0 havalimanienuygunaracinikirala.online
 0.0.0.0 havalimanifilokirala.com
@@ -210891,6 +210948,7 @@
 0.0.0.0 hemenarackiralama.shop
 0.0.0.0 hemenarackiralama724.online
 0.0.0.0 hemenarackiralamahizmeti.com.tr
+0.0.0.0 hemenaracmerkezi.com
 0.0.0.0 hemenaracmutlum.com.tr
 0.0.0.0 hemenaracmutlum.xyz
 0.0.0.0 hemenaracotokiralama.site
@@ -211520,6 +211578,7 @@
 0.0.0.0 hemenrentacarfilo.net
 0.0.0.0 hemenrentacartr.net
 0.0.0.0 hemenrentfilo.com
+0.0.0.0 hemenrezervasyonfilo.xyz
 0.0.0.0 hemenrezervasyonsagla.online
 0.0.0.0 hemenrezervasyonyap.online
 0.0.0.0 hemens-naosnuc.net
@@ -231141,6 +231200,7 @@
 0.0.0.0 ikramlari-prb.ml
 0.0.0.0 ikrammmmmm.xyz
 0.0.0.0 ikramonayparibuda.com
+0.0.0.0 ikramtarimda.theworkpc.com
 0.0.0.0 ikramtercih.xyz
 0.0.0.0 ikredi.online
 0.0.0.0 ikrolhcaii.duckdns.org
@@ -235481,6 +235541,7 @@
 0.0.0.0 indrkahve.cfd
 0.0.0.0 indrm-pzar-haftasi-101.com
 0.0.0.0 indrmadresi1o1.shop
+0.0.0.0 indrmafisleri.dns.army
 0.0.0.0 indrmaktuelss.com
 0.0.0.0 indrmfirsaticn.store
 0.0.0.0 indrmfrsatgunlerim.online
@@ -257831,6 +257892,7 @@
 0.0.0.0 kampira.xyz
 0.0.0.0 kampix.click
 0.0.0.0 kampixo.xyz
+0.0.0.0 kampkaravanoutdoor.live
 0.0.0.0 kamplia.xyz
 0.0.0.0 kamplog1o1.online
 0.0.0.0 kampma-sorgnu.cfd
@@ -262437,6 +262499,7 @@
 0.0.0.0 kedicikno1.xyz
 0.0.0.0 kediciksorgupaneli.online
 0.0.0.0 kedilicuzdan.com
+0.0.0.0 kedimamalarisatisiburada.sbs
 0.0.0.0 kediralopez.church
 0.0.0.0 kedkeldoeldeqdsd123dsad23123.net
 0.0.0.0 kedmolorop.com
@@ -265035,6 +265098,7 @@
 0.0.0.0 kilomtresorgusuchp.web.app
 0.0.0.0 kilomtresorgusukantechp.xyz
 0.0.0.0 kilomtresorgusuonline.web.app
+0.0.0.0 kilomtresorguzmani.web.app
 0.0.0.0 kilomtresorrgu.web.app
 0.0.0.0 kilomtresrguchp.xyz
 0.0.0.0 kilomtresrlgmsabrda.click
@@ -265782,6 +265846,7 @@
 0.0.0.0 kisayakisansicaksurprizler21.com
 0.0.0.0 kisayinayakisansicaksurprizler2.com
 0.0.0.0 kisayindakiaralikozelfirsat.shop
+0.0.0.0 kisayinnozllkmpnya34534.online
 0.0.0.0 kisayontclr.com
 0.0.0.0 kisbest.blogspot.com
 0.0.0.0 kisbest1.blogspot.com
@@ -269746,6 +269811,7 @@
 0.0.0.0 koopmrktndrlmer.duckdns.org
 0.0.0.0 kooponline.vercel.app
 0.0.0.0 koopratftmatkrde.blogdns.org
+0.0.0.0 koopratmarfmrk.blogdns.org
 0.0.0.0 koopremygunlr.duckdns.org
 0.0.0.0 kooprmarktctvbv.blogdns.org
 0.0.0.0 kooprmarktrk.blogdns.org
@@ -272962,6 +273028,7 @@
 0.0.0.0 kurumsal-ilan-671828.com
 0.0.0.0 kurumsal-indirim.com.tr
 0.0.0.0 kurumsal-indirimler.com.tr
+0.0.0.0 kurumsal-indirimler.pages.dev
 0.0.0.0 kurumsal-internet-sube-giris.com
 0.0.0.0 kurumsal-kampanyalar.onlineislemler.kampanyayonetimi.com
 0.0.0.0 kurumsal-kredi-denizbank.duckdns.org
@@ -287076,6 +287143,7 @@
 0.0.0.0 marketgirissok.online
 0.0.0.0 marketgise.xyz
 0.0.0.0 marketgiseniz.xyz
+0.0.0.0 marketgross-com-tr.dns.army
 0.0.0.0 marketgrovehub.shop
 0.0.0.0 markethazir.cfd
 0.0.0.0 marketherindirim.gleeze.com
@@ -287116,6 +287184,8 @@
 0.0.0.0 marketindirimlerfirsatisbs.com
 0.0.0.0 marketindirimlerisizinle.duckdns.org
 0.0.0.0 marketindirmleri.xyz
+0.0.0.0 marketinfirsatlari.click
+0.0.0.0 marketinfirsatlari.xyz
 0.0.0.0 marketing-project.social
 0.0.0.0 marketing-solutions.guru
 0.0.0.0 marketing-success-site.online
@@ -287379,6 +287449,7 @@
 0.0.0.0 markoislemler.com
 0.0.0.0 markoislemleri.com
 0.0.0.0 markoislemleri.org
+0.0.0.0 markooptkgunler.duckdns.org
 0.0.0.0 markosistem.net
 0.0.0.0 markosistem.org
 0.0.0.0 markossolomon.com
@@ -290121,6 +290192,7 @@
 0.0.0.0 megabytesnow.online
 0.0.0.0 megacdn.ml
 0.0.0.0 megacdn.top
+0.0.0.0 megacicek.com
 0.0.0.0 megacitta190004.duckdns.org
 0.0.0.0 megadating333.top
 0.0.0.0 megadencer.top
@@ -297858,6 +297930,7 @@
 0.0.0.0 mobilservis-44.sbs
 0.0.0.0 mobilservis-61.sbs
 0.0.0.0 mobilservis-62.sbs
+0.0.0.0 mobilservis-65.sbs
 0.0.0.0 mobilservis-83.sbs
 0.0.0.0 mobilservis-84.sbs
 0.0.0.0 mobilservis-87.sbs
@@ -304358,6 +304431,7 @@
 0.0.0.0 myggl.io
 0.0.0.0 mygift.space
 0.0.0.0 mygiftedaffairs.com
+0.0.0.0 mygiftofficial.vercel.app
 0.0.0.0 myglobaldocument.com
 0.0.0.0 myglowbook.com
 0.0.0.0 mygnkargosorgulama.com
@@ -306345,6 +306419,7 @@
 0.0.0.0 nazarvakfi.com
 0.0.0.0 nazazsfad.net
 0.0.0.0 nazchecker.com
+0.0.0.0 nazenincicek.com
 0.0.0.0 nazgroup0.com
 0.0.0.0 nazifeevdepaketleme.com
 0.0.0.0 nazihost.zapto.org
@@ -307356,6 +307431,7 @@
 0.0.0.0 neravella.com
 0.0.0.0 neraviona.xyz
 0.0.0.0 nerbacfvd.giize.com
+0.0.0.0 nerbasdve.giize.com
 0.0.0.0 nerbzdcm.com
 0.0.0.0 nerd6ebuhzalkimbenim82.net
 0.0.0.0 nerdealibabacif.duckdns.org
@@ -307551,6 +307627,7 @@
 0.0.0.0 nesrinkurumu.com
 0.0.0.0 nessator.myddns.me
 0.0.0.0 nessn.duckdns.org
+0.0.0.0 nessotokiralama.com
 0.0.0.0 nestarwell.live
 0.0.0.0 nestcart.homes
 0.0.0.0 nesthotelincheon.com
@@ -308926,6 +309003,7 @@
 0.0.0.0 newsworldcity.ml
 0.0.0.0 newswoven.com
 0.0.0.0 newsx24daily.com
+0.0.0.0 newsy0-ut85.cfd
 0.0.0.0 newsystemcontrol.com
 0.0.0.0 newsystemcontroltr.com
 0.0.0.0 newszxbcell.net
@@ -320869,6 +320947,7 @@
 0.0.0.0 online-sepetim.com.tr
 0.0.0.0 online-sepetin-siparis-15.sbs
 0.0.0.0 online-sepetin-siparis-25.sbs
+0.0.0.0 online-sepetin-siparis-35.sbs
 0.0.0.0 online-sepetin.com.tr
 0.0.0.0 online-sepette.com.tr
 0.0.0.0 online-septler-aktif.pro
@@ -323814,6 +323893,7 @@
 0.0.0.0 onlineyaninda.com.tr
 0.0.0.0 onlineyap.xyz
 0.0.0.0 onlineyapay.duckdns.org
+0.0.0.0 onlineyapay.org
 0.0.0.0 onlineyapi-basvuruceponay.vercel.app
 0.0.0.0 onlineyapicepavanjtajbasvurusu.vercel.app
 0.0.0.0 onlineyapicepbasvuruular.vercel.app
@@ -326656,6 +326736,7 @@
 0.0.0.0 otomotiv01charls.shop
 0.0.0.0 otomotivcharls.click
 0.0.0.0 otomotivcharls.live
+0.0.0.0 otomotivkiralago.com.tr
 0.0.0.0 otomotivkiralamago.com.tr
 0.0.0.0 otomtikgecisodmeleriniz.xyz
 0.0.0.0 otomtkdesinbizlerle.net
@@ -343580,6 +343661,7 @@
 0.0.0.0 prmsynnkmpnyyybsvrrrr.info
 0.0.0.0 prmsynnkmpnyyybsvrrrr.live
 0.0.0.0 prmsynnkmpnyyybsvrrrr.pro
+0.0.0.0 prmsynnkpnybsvr235.online
 0.0.0.0 prmsynnn.kmpnyaabsvrr9321.pro
 0.0.0.0 prmsynnnbasvarrrsonfrslarlattt19526874.pro
 0.0.0.0 prmsynnnbasvruukampnya.info
@@ -350601,6 +350683,7 @@
 0.0.0.0 pyke17.hopto.org
 0.0.0.0 pyl2.zapto.org
 0.0.0.0 pyla-tech.com
+0.0.0.0 pylink.cloud
 0.0.0.0 pymcnj.help
 0.0.0.0 pymnt3sapsmngesapsi.ddns.net
 0.0.0.0 pymons.is
@@ -362869,6 +362952,7 @@
 0.0.0.0 ronnterial.com
 0.0.0.0 ronoliffuion.com
 0.0.0.0 ronsafadi.hopto.org
+0.0.0.0 ronskurumsalfilo.com
 0.0.0.0 ront.synergize.co
 0.0.0.0 rontglobalx.com
 0.0.0.0 ronthenughor.com
@@ -373078,6 +373162,7 @@
 0.0.0.0 sarkilarsokaklaraait.net
 0.0.0.0 sarkinindevaminiunuttumamk.sbs
 0.0.0.0 sarkoypansiyon.org
+0.0.0.0 sarkurumsalfilo.com
 0.0.0.0 sarkza7f.ddns.net
 0.0.0.0 sarmadibu.ml
 0.0.0.0 sarmissa.click
@@ -373187,6 +373272,7 @@
 0.0.0.0 satellitejuvenile.top
 0.0.0.0 satellitespecialists.azurewebsites.net
 0.0.0.0 satellitobilize.top
+0.0.0.0 satfilo.com
 0.0.0.0 saticaretim-paramguvende.ga
 0.0.0.0 satici0beranyenigun-satinal-paramgvende.ga
 0.0.0.0 satici0erhantoksoy-satinal-paramgvende-com.tk
@@ -378923,6 +379009,7 @@
 0.0.0.0 sepetler.com.tr
 0.0.0.0 sepetlerim.com.tr
 0.0.0.0 sepetlerimiz.com.tr
+0.0.0.0 sepetleriniz-sizin.com.tr
 0.0.0.0 sepetlerinizeaksin.xyz
 0.0.0.0 sepetlerlmlzdeucuzluklarvar.com
 0.0.0.0 sepetlertukeniyor.site
@@ -379526,6 +379613,7 @@
 0.0.0.0 serverinfo0verify.ddns.net
 0.0.0.0 serveriom.com
 0.0.0.0 serverjainpangwang.pw
+0.0.0.0 serverlane.pro
 0.0.0.0 serverlogs295.xyz
 0.0.0.0 serverlogs37.xyz
 0.0.0.0 serverlolxd.ddns.net
@@ -380613,6 +380701,7 @@
 0.0.0.0 sevindirendaha-dahahaberler-surekli-devamli-burada.com
 0.0.0.0 sevindirenetkinlikgeldi.top
 0.0.0.0 sevindirenhaberyaninda.top
+0.0.0.0 sevindirenler.com
 0.0.0.0 sevindirenmidaha-dahahaberler-surekli-devamli-burada.com
 0.0.0.0 sevindirenmidaha-dahhaberler-suurekli-devamli-burada.com
 0.0.0.0 sevindirenmutluedentumfirsatlarburada.com
@@ -385799,6 +385888,7 @@
 0.0.0.0 siparis-pttavm.online
 0.0.0.0 siparis-sahibinden.com.tr
 0.0.0.0 siparis-satinal.com
+0.0.0.0 siparis-sepeti-guvende-95.sbs
 0.0.0.0 siparis-sepetim.com
 0.0.0.0 siparis-servisi.com
 0.0.0.0 siparis-sorgu.com.tr
@@ -387631,6 +387721,7 @@
 0.0.0.0 skdapersmbfrstkpidaucrtszkrgfrsti.tech
 0.0.0.0 skdbnetr.vercel.app
 0.0.0.0 skde.top
+0.0.0.0 skdfgnkdfngk.sbs
 0.0.0.0 skdfjc.net
 0.0.0.0 skdhkahs.click
 0.0.0.0 skdigitalodemelerimiz.site
@@ -391128,6 +391219,7 @@
 0.0.0.0 sonaktuelindirimfirsati.xyz
 0.0.0.0 sonamanoastudio.com
 0.0.0.0 sonaodeme.net
+0.0.0.0 sonarackiralama.com
 0.0.0.0 sonaralikkampanyalariburada.shop
 0.0.0.0 sonasona1973.ddns.net
 0.0.0.0 sonatayfery.sambal.web.id
@@ -405042,6 +405134,7 @@
 0.0.0.0 talepformudoldur-portal.tk
 0.0.0.0 talepgirisekranim.sbs
 0.0.0.0 talepiade.online
+0.0.0.0 talepisteket.online
 0.0.0.0 talepkayit.com
 0.0.0.0 talepkontrolet.com
 0.0.0.0 talepler-birlik-destek.com
@@ -405791,9 +405884,13 @@
 0.0.0.0 tarmkoopmarkltcv.blogdns.org
 0.0.0.0 tarmkoopmarkonlcn.blogdns.org
 0.0.0.0 tarmkoopmarkonlnodeme.blogdns.com
+0.0.0.0 tarmkoopmarksades.blogdns.org
+0.0.0.0 tarmkoopmarksadukesruy.doesntexist.org
 0.0.0.0 tarmkoopmarksdvc.blogsite.org
 0.0.0.0 tarmkoopmarksghc.blogdns.com
 0.0.0.0 tarmkoopmarksghonlne.blogdns.com
+0.0.0.0 tarmkoopmarksgitruykekre.blogdns.org
+0.0.0.0 tarmkoopmarksgitruykneh.blogdns.com
 0.0.0.0 tarmkoopmarksgv.blogdns.org
 0.0.0.0 tarmkoopmarksgvitley.blogdns.org
 0.0.0.0 tarmkoopmarksgvitruy.blogdns.org
@@ -405847,6 +405944,7 @@
 0.0.0.0 tarmkopmsrkdf.is-a-llama.com
 0.0.0.0 tarmkopmsrrkdflleyey.endofinternet.org
 0.0.0.0 tarmkopmsrrkdflleykay.endofinternet.org
+0.0.0.0 tarmkopmsrrkdflleykuy.gotdns.org
 0.0.0.0 tarmkopmsrrkdflruyley.dontexist.org
 0.0.0.0 tarmkoppmarkonls.blogdns.com
 0.0.0.0 tarmkoppmarkonlsite.blogdns.com
@@ -405869,6 +405967,7 @@
 0.0.0.0 tarmkopsmarkt.blogdns.com
 0.0.0.0 tarmkopson.giize.com
 0.0.0.0 tarmkopsvcc.is-found.org
+0.0.0.0 tarmkorparatfmlrlked.blogdns.org
 0.0.0.0 tarmkosgmark.shacknet.biz
 0.0.0.0 tarmkpmarkonlin.blogdns.com
 0.0.0.0 tarmkpmarkonlinsg.from-ok.com
@@ -406075,6 +406174,7 @@
 0.0.0.0 tatil-sepeti.com.tr
 0.0.0.0 tatil.son.bitti.eldengelenler.click
 0.0.0.0 tatilbasvuru-acikdenizv2denizbank.com
+0.0.0.0 tatilburada.net
 0.0.0.0 tatilburada.online
 0.0.0.0 tatilciniz.co
 0.0.0.0 tatildekieviniz.tk
@@ -406317,6 +406417,7 @@
 0.0.0.0 tbasvuruyap.com
 0.0.0.0 tbavyz.com
 0.0.0.0 tbazxwljmk.duckdns.org
+0.0.0.0 tbb-ebasvuruorg.online
 0.0.0.0 tbb-finans.org
 0.0.0.0 tbb-iadebasvuru.online
 0.0.0.0 tbbbrda-2024webshmn.com
@@ -408786,6 +408887,7 @@
 0.0.0.0 techlabproducts.com
 0.0.0.0 techlina.xyz
 0.0.0.0 techlucky-pro-deals.online
+0.0.0.0 techlumo.pro
 0.0.0.0 techmachin.com
 0.0.0.0 techmag.space
 0.0.0.0 techmaha.pw
@@ -411283,6 +411385,7 @@
 0.0.0.0 terezoreolugi.webflow.io
 0.0.0.0 terfegneder.net
 0.0.0.0 terfioxf.info
+0.0.0.0 tergesns.giize.com
 0.0.0.0 terhgs.com
 0.0.0.0 teriar.cyou
 0.0.0.0 teribahnmean.com
@@ -415181,6 +415284,7 @@
 0.0.0.0 todidnwron.com
 0.0.0.0 todoexy.su
 0.0.0.0 todogalaxyapp.com
+0.0.0.0 todolistk.click
 0.0.0.0 toduhu.info
 0.0.0.0 todys22fr.com
 0.0.0.0 toeawuqmiz.duckdns.org
@@ -417368,6 +417472,8 @@
 0.0.0.0 topstocksolutions.com
 0.0.0.0 topstravel.com
 0.0.0.0 toptan-al-hemen.com
+0.0.0.0 toptan-alisveris.my-homeip.de
+0.0.0.0 toptan-file.my-homeip.de
 0.0.0.0 toptanalisverismarketi.com
 0.0.0.0 toptancinizburada.sbs
 0.0.0.0 toptandirekt.com.tr
@@ -422421,6 +422527,7 @@
 0.0.0.0 trendyl.net
 0.0.0.0 trendylexpress.com
 0.0.0.0 trendylindirimsaatleri.com
+0.0.0.0 trendylo.shop
 0.0.0.0 trendymandy.store
 0.0.0.0 trendymartshop.shop
 0.0.0.0 trendyo1.com
@@ -424347,6 +424454,7 @@
 0.0.0.0 troubleyourappleid-231.duckdns.org
 0.0.0.0 trougefils.info
 0.0.0.0 troulesmeluinous.top
+0.0.0.0 troumore-t10x.shop
 0.0.0.0 trouserlanditd.com
 0.0.0.0 trousernterent.buzz
 0.0.0.0 trousersembodiment.top
@@ -436639,6 +436747,7 @@
 0.0.0.0 uygunarabakiralama.com.tr
 0.0.0.0 uygunarackirala.com.tr
 0.0.0.0 uygunarackirala.net
+0.0.0.0 uygunarackirala.xyz
 0.0.0.0 uygunarackiralama.org
 0.0.0.0 uygunarackirama-avis.com
 0.0.0.0 uygunasendealkargonnkapiaaa.com
@@ -444227,6 +444336,7 @@
 0.0.0.0 veyronix.biz
 0.0.0.0 veyrouna.com
 0.0.0.0 veyselgeliyorumdiyarbakir.tk
+0.0.0.0 vez6174.site
 0.0.0.0 vezawahoy.com
 0.0.0.0 vezgecmemanadolu.online
 0.0.0.0 vezne-elekttronik.weebly.com
@@ -453738,6 +453848,7 @@
 0.0.0.0 whodoyouthinkiam.ddns.net
 0.0.0.0 whoer-vpn.net
 0.0.0.0 whoevercynical.top
+0.0.0.0 whofen.com
 0.0.0.0 whograyz.cfd
 0.0.0.0 whoint.co
 0.0.0.0 whoisdomain.zapto.org
@@ -461087,12 +461198,15 @@
 0.0.0.0 www-thatytb-remotevp-info.myonlineportal.ch
 0.0.0.0 www-thatytb-remotevp-info21.myonlineportal.ch
 0.0.0.0 www-this-careervp1-veptany.myonlineportal.ch
+0.0.0.0 www-thisbt-cptayr-tanveb2.myonlineportal.de
+0.0.0.0 www-thisbtb-veptan-shtm0.myonlineportal.de
 0.0.0.0 www-thunderblrd.top
 0.0.0.0 www-tkgm-gov-tr.translate.goog
 0.0.0.0 www-tl-xxx2.blogspot.com
 0.0.0.0 www-tmmuzfrsatay.com.tr
 0.0.0.0 www-tmmuzfrsatay.online
 0.0.0.0 www-tmmuzfrsatay.xyz
+0.0.0.0 www-tnsbt-logaritm-vptc.myonlineportal.de
 0.0.0.0 www-togg-com-tr-1.blogspot.com
 0.0.0.0 www-tojs-pak-ettt12.blogspot.com
 0.0.0.0 www-toki-basvur-gov-tr.click
@@ -475749,6 +475863,7 @@
 0.0.0.0 yenibmwx3.fit
 0.0.0.0 yenibolge.online
 0.0.0.0 yenibosvurusorgulamazirat.com
+0.0.0.0 yenibulten1.ooguy.com
 0.0.0.0 yenibutik.fun
 0.0.0.0 yenibvruu.click
 0.0.0.0 yenibvruu10.click
@@ -476807,6 +476922,7 @@
 0.0.0.0 yeniyil-acikdenizdehediyeler.com
 0.0.0.0 yeniyil-acikdenizv2denizbankbasvuru.com
 0.0.0.0 yeniyil-bntr.com
+0.0.0.0 yeniyil-cepteteb.my-homeip.de
 0.0.0.0 yeniyil-denizle.com
 0.0.0.0 yeniyil-etkinlikler.click
 0.0.0.0 yeniyil-etkinlikler.com
@@ -476842,6 +476958,7 @@
 0.0.0.0 yeniyil-sepette.shop
 0.0.0.0 yeniyil-subegirisler.com
 0.0.0.0 yeniyil-surprizleribasladi.com
+0.0.0.0 yeniyil-teb.my-homeip.de
 0.0.0.0 yeniyil-turkcell-iletisim.com
 0.0.0.0 yeniyil-yenis-iste.top
 0.0.0.0 yeniyil.cfd
