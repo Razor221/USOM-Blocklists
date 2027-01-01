@@ -1303,6 +1303,7 @@
 *://*.101cekilis.com.tr/*
 *://*.101cekilis.online/*
 *://*.101cekilis.xyz/*
+*://*.101ceps.site/*
 *://*.101clouddyy.store/*
 *://*.101cn010101bn01010132010199331.online/*
 *://*.101cokalazode.com/*
@@ -8690,6 +8691,7 @@
 *://*.345654345660.online/*
 *://*.345654345660.xyz/*
 *://*.345670967965960.cloud/*
+*://*.3456743673.sbs/*
 *://*.3457456.site/*
 *://*.34575423125.buzz/*
 *://*.34575423125.click/*
@@ -41039,6 +41041,7 @@
 *://*.avsarabakiralago.com/*
 *://*.avsarabakiralama.net/*
 *://*.avsarabakiralama.online/*
+*://*.avsarachizmetleri.com/*
 *://*.avsaracinfilo.com/*
 *://*.avsaracingelsin.com/*
 *://*.avsaracinkurumsal.com/*
@@ -41063,6 +41066,7 @@
 *://*.avsarckirahizmet.xyz/*
 *://*.avsarotokiralama.online/*
 *://*.avsarotomobil.online/*
+*://*.avsautoonline.com/*
 *://*.avsbayi.com/*
 *://*.avsbireysel.com/*
 *://*.avsbireyselarac.com/*
@@ -41075,6 +41079,7 @@
 *://*.avscarkiralama.com/*
 *://*.avscarline.com/*
 *://*.avscarrental.net/*
+*://*.avscars.net/*
 *://*.avscarsfilo.com/*
 *://*.avscarturkey.com/*
 *://*.avscarturkey.net/*
@@ -41187,6 +41192,7 @@
 *://*.avskiralamakiralama.net/*
 *://*.avskiralamamerkezi.com/*
 *://*.avskiralamanoktasi.com/*
+*://*.avskiralamaofisi.com/*
 *://*.avskiralamatr.com/*
 *://*.avskiralamayeri.com/*
 *://*.avskiralik.com/*
@@ -41261,6 +41267,7 @@
 *://*.avsskiirala.com/*
 *://*.avsturkiye.com/*
 *://*.avsturkiyefilo.com/*
+*://*.avsviprent.com/*
 *://*.avsvmcloud.com/*
 *://*.avsyanimda.com/*
 *://*.avsyaninda.com/*
@@ -50410,6 +50417,7 @@
 *://*.beddemrgo.top/*
 *://*.beddingdepise.top/*
 *://*.bedekteferheye.online/*
+*://*.bedel.lol/*
 *://*.bedellimsbhizmetyeri.org/*
 *://*.bedelliyekredi.com/*
 *://*.bedelsizler.com/*
@@ -61037,6 +61045,7 @@
 *://*.biz-yeniden-kalkinacagiz-beraber.sbs/*
 *://*.biz.ua/*
 *://*.biz9holdings.com/*
+*://*.biza101.site/*
 *://*.bizacildeyiz.xyz/*
 *://*.bizadvice.online/*
 *://*.bizaileyizvakif.click/*
@@ -101640,6 +101649,7 @@
 *://*.dijiitalincepte532.top/*
 *://*.dijiitalkanal1163.sbs/*
 *://*.dijiitalkanal122.sbs/*
+*://*.dijiitalkanal164323.sbs/*
 *://*.dijiitalkanal19115.sbs/*
 *://*.dijiitalkanal19235.sbs/*
 *://*.dijiitalkanal202627.sbs/*
@@ -125106,6 +125116,7 @@
 *://*.enuygunarabakiralama.com/*
 *://*.enuygunarabakiralama.com.tr/*
 *://*.enuygunarabakiralama.xyz/*
+*://*.enuygunarac.net/*
 *://*.enuygunaracinikirala.com/*
 *://*.enuygunarackirala.com.tr/*
 *://*.enuygunarackirala.rest/*
@@ -133271,6 +133282,7 @@
 *://*.favorablerenown.top/*
 *://*.favorfire.net/*
 *://*.favorihizmetim.click/*
+*://*.favoriler-dolap.com/*
 *://*.favorimekan.click/*
 *://*.favorisatis.com.tr/*
 *://*.favorite-hotels.com/*
@@ -216377,6 +216389,7 @@
 *://*.kocotomonlineodeme.com/*
 *://*.kocotorent.com/*
 *://*.kocotorent.net/*
+*://*.kocotorentcar.com/*
 *://*.kocotorentcars.com/*
 *://*.kocotorezervasyon.com/*
 *://*.kocotorezervasyon.net/*
@@ -216590,6 +216603,8 @@
 *://*.kolaycaidat1.online/*
 *://*.kolaycampya.click/*
 *://*.kolaycaodeme.com/*
+*://*.kolaycarskirala.com.tr/*
+*://*.kolaycarskiralama.com.tr/*
 *://*.kolaycasindiclick.store/*
 *://*.kolaycisiqorta.com.tr/*
 *://*.kolaycisiqorta.xyz/*
@@ -216667,6 +216682,7 @@
 *://*.kolayotokiralama.net/*
 *://*.kolayotokiralama.online/*
 *://*.kolayotomotivfilo.com/*
+*://*.kolayotomotivkiralama.com.tr/*
 *://*.kolayotorentacar.net/*
 *://*.kolayotorentacar.online/*
 *://*.kolaypaneltr.com/*
@@ -237975,6 +237991,7 @@
 *://*.mobildepromsyoncebdegarantimcebim.info/*
 *://*.mobildepromsyoncebdegarantimfark.info/*
 *://*.mobildeqnbonlinesubem.info/*
+*://*.mobildes101.site/*
 *://*.mobildestek-iadelerimedevletgovtr.com/*
 *://*.mobildestekgirisislemler.app/*
 *://*.mobildestekpandemi.com/*
@@ -238714,6 +238731,7 @@
 *://*.mobilservisi-3.com/*
 *://*.mobilservisi-4.com/*
 *://*.mobilservisi-6.com/*
+*://*.mobilservisi-61.sbs/*
 *://*.mobilservisi-8.com/*
 *://*.mobilservisi.com/*
 *://*.mobilservisim.com/*
@@ -245610,6 +245628,7 @@
 *://*.ne-lazimsa-carfursada.online/*
 *://*.ne-lazimsa.online/*
 *://*.ne-varsa-kenari-birak.sbs/*
+*://*.ne101.site/*
 *://*.nea1o1.net/*
 *://*.neaachar.com/*
 *://*.neaacred.top/*
@@ -262674,6 +262693,7 @@
 *://*.ozetodeme.tk/*
 *://*.ozexlgun-vmtyqsl-zpwun-rba.click/*
 *://*.ozfadpkmc.com/*
+*://*.ozfilo.com/*
 *://*.ozgalaksim.online/*
 *://*.ozgarion.org/*
 *://*.ozgefilmyapimgovtr.net/*
@@ -264698,6 +264718,7 @@
 *://*.panelcik.us/*
 *://*.panelcik.xyz/*
 *://*.panelciler-1.xyz/*
+*://*.panelciler-2.xyz/*
 *://*.panelciler.xyz/*
 *://*.panelconviction.top/*
 *://*.paneldata.net/*
@@ -279998,6 +280019,7 @@
 *://*.pttkmsklz.com/*
 *://*.pttkmsorgu.com/*
 *://*.pttkmsorgualmzn.com/*
+*://*.pttkmsorgucusu1.xyz/*
 *://*.pttkmsorgula.shop/*
 *://*.pttkmsorgulama.sbs/*
 *://*.pttkmsorgulama.shop/*
@@ -285531,6 +285553,7 @@
 *://*.ranvdylaslfa.com/*
 *://*.ranvmum.net/*
 *://*.ranvsunuztvk.net/*
+*://*.ranvsunuztvks.site/*
 *://*.ranvu-nvi.net/*
 *://*.ranvuydklagasa.net/*
 *://*.ranvzspzixl.net/*
@@ -287421,6 +287444,7 @@
 *://*.renewslam.top/*
 *://*.renewxd.com/*
 *://*.renfilo.com/*
+*://*.renfilo.online/*
 *://*.rengston.buzz/*
 *://*.rengular11.today/*
 *://*.renkisigi.click/*
@@ -294289,6 +294313,7 @@
 *://*.sahibindenkargoiletisim.com/*
 *://*.sahibindenkargoo.com/*
 *://*.sahibindenkaskodestek.com/*
+*://*.sahibindenkaskoiletisim.com/*
 *://*.sahibindenkaskomdestek.com/*
 *://*.sahibindenkiralikaraclar.com/*
 *://*.sahibindenkisaodeme.tk/*
@@ -296844,6 +296869,7 @@
 *://*.sbogovtr.com/*
 *://*.sbosodemesistemi.org/*
 *://*.sbosodemesistemim.org/*
+*://*.sbossagsg.sbs/*
 *://*.sbouphonias.com/*
 *://*.sbperakgmhizligecis.net/*
 *://*.sbperalkgmhizligecis.net/*
@@ -312165,6 +312191,7 @@
 *://*.sorgupaneli.rest/*
 *://*.sorgupaneli.shop/*
 *://*.sorgupaneli.site/*
+*://*.sorgupaneli.space/*
 *://*.sorgupaneli.store/*
 *://*.sorgupaneli.vip/*
 *://*.sorgupaneli.world/*
@@ -314558,6 +314585,7 @@
 *://*.sprosonlukampnypazarci.com/*
 *://*.sprxxs-nvy.net/*
 *://*.sprzfrsat.shop/*
+*://*.sps101.site/*
 *://*.spselc.org/*
 *://*.spshhstrm.com/*
 *://*.spsleyakgmhizligecis.net/*
@@ -315482,6 +315510,7 @@
 *://*.stanley-temmuz.com.tr/*
 *://*.stanley-temmuz.net.tr/*
 *://*.stanley-temmuz.tv.tr/*
+*://*.stanley-termos-turkiye.com/*
 *://*.stanley15.shop/*
 *://*.stanley20.shop/*
 *://*.stanley499atermos.com/*
@@ -342479,6 +342508,7 @@
 *://*.tuvtrkrandvu.com/*
 *://*.tuvtrkrandvu.net/*
 *://*.tuvtrkrezervasyon-muayene.com/*
+*://*.tuvtrksefiritekkalem.xyz/*
 *://*.tuvtrksswtca.click/*
 *://*.tuvtrkxes.net/*
 *://*.tuvtrmuayenehizmetin.com/*
@@ -347095,6 +347125,7 @@
 *://*.uyapdava.com/*
 *://*.uyapdavaceza.com/*
 *://*.uyapdavaesorgu.org/*
+*://*.uyapdavalarim.xyz/*
 *://*.uyapdavam.com/*
 *://*.uyapdavasorgula.cfd/*
 *://*.uyapdavasorgula.com/*
@@ -380070,6 +380101,9 @@
 *://*.yilbasinda-yapikredi.com/*
 *://*.yilbasinda.com/*
 *://*.yilbasinda101.icu/*
+*://*.yilbasindabunlarkacmaz.online/*
+*://*.yilbasindabunlarkacmaz.site/*
+*://*.yilbasindabunlarkaraca.store/*
 *://*.yilbasindacekilis.com/*
 *://*.yilbasindadenizlesenle.online/*
 *://*.yilbasindadurmuyoruzarkadasizlerleoynuyoruz.sbs/*
